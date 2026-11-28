@@ -23,9 +23,9 @@ Block), damit bestehende Inhalte, TSconfig und Rechte erhalten bleiben.
 
 ## Einbindung
 
-Die Extension hat kein Site Set. Das TypoScript wird im Sitepackage per
-`@import 'EXT:ps14_modules/Configuration/TypoScript/setup.typoscript'`
-eingebunden. Die Inhaltselemente nutzen `lib.contentElement` (Layout `Default`
+Das TypoScript kommt über das Site Set `ps14/modules` (Eintrag in
+`packages/ps14_site/Configuration/Sets/Site/config.yaml` unter
+`dependencies`; hängt von `foundation/settings` ab und lädt danach). Die Inhaltselemente nutzen `lib.contentElement` (Layout `Default`
 aus ps14_foundation) und den Data Processor `record-transformation`
 (`{record}`); Template- und Partial-Pfade liegen auf Key `50`.
 
